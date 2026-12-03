@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=https://yurupo.github.io/busclock-in-nagoya/">
+  <link rel="canonical" href="https://yurupo.github.io/busclock-in-nagoya/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BusClock in Nagoya は、名古屋市バスの次の予定発車時刻と発車までの残り時間を表示する、Windows 向けの無料アプリです。">
+  <title>BusClock in Nagoya | Yurupo!</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../busclock.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="wrap site-header">
+    <a class="brand" href="../">Yurupo<b>!</b> <small>CREATIVE HOME</small></a>
+    <a class="back" href="../#busclock">← 作品一覧へ</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <p class="label"><span class="signal"></span> NAGOYA CITY BUS / DESKTOP APP</p>
+        <h1 id="title">BusClock <span>in Nagoya</span></h1>
+        <p class="headline">次の市バスまで、あと何分？</p>
+        <p class="lead">BusClock in Nagoya の紹介・ダウンロードは公式サイトへ移動しました。</p>
+        <a class="button" href="https://yurupo.github.io/busclock-in-nagoya/">公式サイトへ移動</a>
+        <p class="release-meta">Windows 11（x64） <span aria-hidden="true">/</span> 無料 <span aria-hidden="true">/</span> v0.1.7</p>
+      </div>
+      <figure class="board">
+        <div class="board-top">
+          <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="5" y="4" width="22" height="23" rx="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M5 17h22M16 8v9M9 27v3m14-3v3M9 8h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="10" cy="22" r="1.5" fill="currentColor"/><circle cx="22" cy="22" r="1.5" fill="currentColor"/>
+          </svg>
+          <div><span class="label">DEPARTURE BOARD</span><strong>次の発車</strong></div>
+          <span class="board-tag">時刻表</span>
+        </div>
+        <div class="board-stop"><span>選択した停留所</span><span>選択した系統・行先・のりば</span></div>
+        <dl class="board-times">
+          <div><dt>予定発車</dt><dd>08:42</dd></div>
+          <div><dt>発車まで</dt><dd>あと <b>5</b> 分</dd></div>
+        </dl>
+        <div class="route" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <figcaption>表示イメージ · 時刻と残り時間は例です</figcaption>
+      </figure>
+    </section>
+
+    <section class="section wrap" aria-labelledby="features">
+      <div class="section-heading">
+        <p class="label">01 / HOW IT WORKS</p>
+        <h2 id="features">乗りたいバスの、<br>発車までがわかる。</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="step-number" aria-hidden="true">01</span><div><h3>停留所と乗る便を絞る</h3><p>停留所を検索し、系統・行先・のりばを選びます。</p></div></li>
+        <li><span class="step-number" aria-hidden="true">02</span><div><h3>次の発車と残り時間を見る</h3><p>選んだ条件に合う次の予定発車時刻と、発車までの残り時間を確認できます。</p></div></li>
+        <li><span class="step-number" aria-hidden="true">03</span><div><h3>表示を切り替える</h3><p>設定や時刻を確認するウィンドウ表示と、コンパクトなウィジェット表示を切り替えられます。</p></div></li>
+      </ol>
+    </section>
+
+    <section class="data" aria-labelledby="data-title">
+      <div class="wrap data-inner">
+        <div>
+          <p class="label">02 / TIMETABLE DATA</p>
+          <h2 id="data-title">時刻表データの出典</h2>
+        </div>
+        <div>
+          <p>名古屋市（交通局）が公開する「市バスGTFS-JPデータ」を、検索・表示用に加工して使用しています。</p>
+          <p>BusClock in Nagoya は個人開発の非公式アプリです。表示は時刻表に基づく予定時刻です。実際の運行状況は交通局の案内をご確認ください。</p>
+          <div class="data-links">
+            <a href="https://data.bodik.jp/dataset/231002_7109030000_bus-gtfs-jp">名古屋市のデータセット ↗</a>
+            <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="download" aria-labelledby="availability">
+      <div class="section-heading">
+        <p class="label">03 / AVAILABILITY</p>
+        <h2 id="availability">対応環境と公開状況</h2>
+      </div>
+      <div class="platforms">
+        <article class="platform available">
+          <span class="status"><span class="signal"></span> 公開済み</span>
+          <h3>Windows</h3>
+          <p>Windows 11（x64）向けの v0.1.7 を GitHub で無料配布しています。インストーラーはリリースページの「Assets」にあります。</p>
+          <p>v0.1.7 では、F5 キーでの全画面切り替え、始発便の発車1分前からの点滅表示、大曽根や新瑞橋など30停留所でののりばの場所案内に対応しました。</p>
+          <a class="button" href="https://yurupo.github.io/busclock-in-nagoya/">公式サイトへ移動</a>
+        </article>
+        <article class="platform">
+          <span class="status pending">開発・検証段階</span>
+          <h3>その他の環境</h3>
+          <ul class="devices" aria-label="開発・検証段階の環境">
+            <li>Android</li><li>iPad</li><li>Web</li><li>Linux</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <a class="brand" href="../">Yurupo<b>!</b></a>
+    <a class="back" href="../#works">つくったものを見る ↗</a>
+  </footer>
+</body>
+</html>
